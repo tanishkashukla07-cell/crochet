@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<!-- saved from url=(0173)file:///C:/Users/DELL/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/72A3E47D1F640DD2DF55A402DC4E264D94D72A26/transfers/2026-21/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loopy Yarns — Handmade Crochet Shop</title>
+<link href="./Loopy Yarns_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FDF6EE;
+    --warm-white: #FFFBF7;
+    --blush: #F2C4A0;
+    --terracotta: #C9714A;
+    --terracotta-dark: #A0522D;
+    --sage: #8BA888;
+    --sage-light: #D4E3D2;
+    --charcoal: #2E2E2E;
+    --mid: #6B5F57;
+    --light-border: #E8DDD5;
+    --card-bg: #FFFDF9;
+    --badge-sale: #E05252;
+    --badge-new: #5A8F5E;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--charcoal);
+    min-height: 100vh;
+  }
+
+  /* NAV */
+  nav {
+    background: var(--warm-white);
+    border-bottom: 1px solid var(--light-border);
+    position: sticky; top: 0; z-index: 100;
+    padding: 0 5%;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+  }
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem; color: var(--terracotta);
+    text-decoration: none; letter-spacing: -0.5px;
+  }
+  .logo span { font-style: italic; color: var(--charcoal); }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a { text-decoration: none; color: var(--mid); font-size: 0.9rem; font-weight: 500; transition: color .2s; }
+  .nav-links a:hover { color: var(--terracotta); }
+  .nav-right { display: flex; align-items: center; gap: 1rem; }
+  .search-box {
+    border: 1px solid var(--light-border);
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem;
+    background: var(--cream);
+    outline: none; width: 180px;
+    transition: border-color .2s;
+  }
+  .search-box:focus { border-color: var(--terracotta); }
+  .cart-btn {
+    background: var(--terracotta);
+    color: white; border: none; border-radius: 20px;
+    padding: 8px 18px; cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem; font-weight: 500;
+    display: flex; align-items: center; gap: 6px;
+    transition: background .2s;
+  }
+  .cart-btn:hover { background: var(--terracotta-dark); }
+  .cart-count {
+    background: white; color: var(--terracotta);
+    border-radius: 50%; width: 20px; height: 20px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.75rem; font-weight: 700;
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, #F7EDE2 0%, #EDD9C8 50%, #E8CDB8 100%);
+    padding: 80px 5%;
+    display: flex; align-items: center; gap: 4rem;
+    min-height: 440px;
+  }
+  .hero-text { flex: 1; }
+  .hero-tag {
+    display: inline-block;
+    background: var(--terracotta); color: white;
+    font-size: 0.75rem; font-weight: 500;
+    padding: 4px 12px; border-radius: 12px;
+    margin-bottom: 1.2rem; letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.15;
+    color: var(--charcoal);
+    margin-bottom: 1rem;
+  }
+  .hero h1 em { color: var(--terracotta); font-style: italic; }
+  .hero p { color: var(--mid); font-size: 1rem; line-height: 1.7; max-width: 440px; margin-bottom: 2rem; }
+  .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--terracotta); color: white;
+    border: none; padding: 12px 28px;
+    border-radius: 24px; font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem; font-weight: 500; cursor: pointer;
+    transition: background .2s, transform .15s;
+  }
+  .btn-primary:hover { background: var(--terracotta-dark); transform: translateY(-1px); }
+  .btn-outline {
+    background: transparent; color: var(--terracotta);
+    border: 2px solid var(--terracotta); padding: 12px 28px;
+    border-radius: 24px; font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem; font-weight: 500; cursor: pointer;
+    transition: all .2s;
+  }
+  .btn-outline:hover { background: var(--terracotta); color: white; }
+  .hero-art {
+    flex: 0 0 320px; height: 320px;
+    background: var(--warm-white);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 9rem; border: 8px solid var(--blush);
+    box-shadow: 0 12px 40px rgba(201,113,74,0.15);
+    position: relative;
+  }
+  .hero-float {
+    position: absolute; background: white;
+    border-radius: 12px; padding: 10px 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    font-size: 0.8rem; font-weight: 500;
+  }
+  .hero-float.f1 { top: 20px; right: -20px; color: var(--sage); }
+  .hero-float.f2 { bottom: 40px; left: -30px; color: var(--terracotta); }
+
+  /* STATS BAR */
+  .stats-bar {
+    background: var(--terracotta);
+    color: white; padding: 18px 5%;
+    display: flex; justify-content: center; gap: 4rem; flex-wrap: wrap;
+  }
+  .stat { text-align: center; }
+  .stat-num { font-size: 1.4rem; font-weight: 600; font-family: 'Playfair Display', serif; }
+  .stat-label { font-size: 0.8rem; opacity: 0.85; }
+
+  /* SECTION */
+  section { padding: 60px 5%; }
+  .section-header { text-align: center; margin-bottom: 40px; }
+  .section-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem; color: var(--charcoal);
+    margin-bottom: 0.5rem;
+  }
+  .section-header p { color: var(--mid); font-size: 0.95rem; }
+  .section-tag {
+    display: inline-block; color: var(--terracotta);
+    font-size: 0.8rem; font-weight: 500; letter-spacing: 2px;
+    text-transform: uppercase; margin-bottom: 0.5rem;
+  }
+
+  /* FILTER BAR */
+  .filter-bar {
+    display: flex; gap: 0.7rem; justify-content: center;
+    flex-wrap: wrap; margin-bottom: 36px;
+  }
+  .filter-btn {
+    padding: 7px 18px; border-radius: 20px;
+    border: 1.5px solid var(--light-border);
+    background: white; color: var(--mid);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem; cursor: pointer;
+    transition: all .2s;
+  }
+  .filter-btn:hover, .filter-btn.active {
+    background: var(--terracotta); color: white;
+    border-color: var(--terracotta);
+  }
+
+  /* PRODUCT GRID */
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+  }
+  .product-card {
+    background: var(--card-bg);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--light-border);
+    transition: transform .2s, box-shadow .2s;
+    position: relative;
+  }
+  .product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.1); }
+  .product-img {
+    height: 200px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 5rem;
+    position: relative;
+  }
+  .badge {
+    position: absolute; top: 10px; left: 10px;
+    font-size: 0.7rem; font-weight: 600;
+    padding: 3px 9px; border-radius: 8px; color: white;
+    text-transform: uppercase; letter-spacing: 0.5px;
+  }
+  .badge.sale { background: var(--badge-sale); }
+  .badge.new { background: var(--badge-new); }
+  .badge.bestseller { background: var(--terracotta); }
+  .wishlist-btn {
+    position: absolute; top: 10px; right: 10px;
+    background: white; border: none; border-radius: 50%;
+    width: 32px; height: 32px; cursor: pointer;
+    font-size: 1rem; display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12); transition: transform .15s;
+  }
+  .wishlist-btn:hover { transform: scale(1.15); }
+  .wishlist-btn.liked { color: var(--badge-sale); }
+  .product-info { padding: 14px 16px 18px; }
+  .product-cat { font-size: 0.72rem; color: var(--terracotta); font-weight: 500; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+  .product-name { font-size: 0.97rem; font-weight: 500; color: var(--charcoal); margin-bottom: 6px; line-height: 1.3; }
+  .product-desc { font-size: 0.8rem; color: var(--mid); margin-bottom: 10px; line-height: 1.5; }
+  .stars { color: #E5A526; font-size: 0.8rem; margin-bottom: 8px; }
+  .stars span { color: var(--mid); font-size: 0.75rem; margin-left: 4px; }
+  .product-footer { display: flex; align-items: center; justify-content: space-between; }
+  .price { font-size: 1.1rem; font-weight: 600; color: var(--charcoal); }
+  .price .original { font-size: 0.85rem; color: var(--mid); text-decoration: line-through; margin-right: 4px; font-weight: 400; }
+  .add-btn {
+    background: var(--terracotta); color: white;
+    border: none; border-radius: 20px;
+    padding: 7px 14px; font-size: 0.82rem; font-weight: 500;
+    cursor: pointer; font-family: 'DM Sans', sans-serif;
+    transition: background .15s, transform .15s;
+  }
+  .add-btn:hover { background: var(--terracotta-dark); }
+  .add-btn:active { transform: scale(0.96); }
+  .add-btn.added { background: var(--sage); }
+
+  /* HIDDEN PRODUCT */
+  .product-card.hidden { display: none; }
+
+  /* FEATURES */
+  .features { background: var(--warm-white); }
+  .features-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 24px;
+  }
+  .feature-card {
+    text-align: center; padding: 28px 20px;
+    border: 1px solid var(--light-border); border-radius: 14px;
+    background: white;
+  }
+  .feature-icon { font-size: 2.5rem; margin-bottom: 14px; }
+  .feature-card h3 { font-family: 'Playfair Display', serif; font-size: 1.05rem; margin-bottom: 6px; }
+  .feature-card p { font-size: 0.85rem; color: var(--mid); line-height: 1.6; }
+
+  /* NEWSLETTER */
+  .newsletter {
+    background: var(--terracotta);
+    color: white; text-align: center; padding: 60px 5%;
+  }
+  .newsletter h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 0.7rem; }
+  .newsletter p { opacity: 0.9; margin-bottom: 1.8rem; }
+  .newsletter-form { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .newsletter-form input {
+    padding: 12px 20px; border-radius: 24px; border: none;
+    font-family: 'DM Sans', sans-serif; font-size: 0.95rem;
+    width: 300px; outline: none;
+  }
+  .newsletter-form button {
+    background: var(--charcoal); color: white;
+    border: none; border-radius: 24px; padding: 12px 24px;
+    font-family: 'DM Sans', sans-serif; font-size: 0.95rem;
+    font-weight: 500; cursor: pointer;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--charcoal); color: rgba(255,255,255,0.75);
+    padding: 50px 5% 24px;
+  }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 40px; }
+  .footer-brand h3 { font-family: 'Playfair Display', serif; color: var(--blush); font-size: 1.5rem; margin-bottom: 12px; }
+  .footer-brand p { font-size: 0.87rem; line-height: 1.7; }
+  .footer-col h4 { color: white; font-size: 0.9rem; font-weight: 500; margin-bottom: 14px; }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 8px; font-size: 0.85rem; cursor: pointer; }
+  .footer-col li:hover { color: var(--blush); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; text-align: center; font-size: 0.82rem; }
+
+  /* CART SIDEBAR */
+  .cart-overlay {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.45);
+    z-index: 200; opacity: 0; pointer-events: none; transition: opacity .25s;
+  }
+  .cart-overlay.open { opacity: 1; pointer-events: all; }
+  .cart-sidebar {
+    position: fixed; right: -440px; top: 0; bottom: 0;
+    width: 420px; max-width: 95vw;
+    background: var(--warm-white);
+    z-index: 300; transition: right .3s ease;
+    display: flex; flex-direction: column;
+    box-shadow: -8px 0 40px rgba(0,0,0,0.15);
+  }
+  .cart-sidebar.open { right: 0; }
+  .cart-header {
+    padding: 20px 24px; border-bottom: 1px solid var(--light-border);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .cart-header h2 { font-family: 'Playfair Display', serif; font-size: 1.3rem; }
+  .close-btn {
+    background: none; border: none; font-size: 1.5rem;
+    cursor: pointer; color: var(--mid); line-height: 1;
+  }
+  .cart-items { flex: 1; overflow-y: auto; padding: 16px 24px; }
+  .cart-item {
+    display: flex; gap: 14px; align-items: center;
+    padding: 14px 0; border-bottom: 1px solid var(--light-border);
+  }
+  .cart-item-img { font-size: 2.5rem; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; background: var(--cream); border-radius: 10px; flex-shrink: 0; }
+  .cart-item-info { flex: 1; }
+  .cart-item-name { font-size: 0.9rem; font-weight: 500; margin-bottom: 4px; }
+  .cart-item-price { font-size: 0.85rem; color: var(--terracotta); font-weight: 500; }
+  .qty-control { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+  .qty-btn {
+    background: var(--cream); border: 1px solid var(--light-border);
+    border-radius: 50%; width: 24px; height: 24px;
+    cursor: pointer; font-size: 1rem; line-height: 1;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .qty-num { font-size: 0.9rem; font-weight: 500; min-width: 20px; text-align: center; }
+  .remove-item { background: none; border: none; color: var(--mid); cursor: pointer; font-size: 1.2rem; }
+  .remove-item:hover { color: var(--badge-sale); }
+  .cart-footer { padding: 20px 24px; border-top: 1px solid var(--light-border); }
+  .cart-totals { margin-bottom: 16px; }
+  .cart-row { display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 6px; }
+  .cart-row.total { font-weight: 600; font-size: 1.05rem; border-top: 1px solid var(--light-border); padding-top: 10px; margin-top: 6px; }
+  .checkout-btn {
+    width: 100%; background: var(--terracotta); color: white;
+    border: none; border-radius: 24px; padding: 14px;
+    font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 500;
+    cursor: pointer; transition: background .2s;
+  }
+  .checkout-btn:hover { background: var(--terracotta-dark); }
+  .empty-cart { text-align: center; padding: 60px 20px; color: var(--mid); }
+  .empty-cart div { font-size: 4rem; margin-bottom: 16px; }
+
+  /* PAYMENT MODAL */
+  .modal-overlay {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.55);
+    z-index: 400; display: none; align-items: center; justify-content: center;
+    padding: 20px;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal {
+    background: white; border-radius: 20px; width: 100%; max-width: 520px;
+    max-height: 90vh; overflow-y: auto;
+    padding: 36px; position: relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  }
+  .modal h2 { font-family: 'Playfair Display', serif; font-size: 1.6rem; margin-bottom: 6px; }
+  .modal-subtitle { color: var(--mid); font-size: 0.9rem; margin-bottom: 28px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-group { margin-bottom: 16px; }
+  .form-group label { display: block; font-size: 0.83rem; font-weight: 500; color: var(--mid); margin-bottom: 6px; }
+  .form-group input, .form-group select {
+    width: 100%; padding: 10px 14px;
+    border: 1.5px solid var(--light-border); border-radius: 10px;
+    font-family: 'DM Sans', sans-serif; font-size: 0.92rem;
+    outline: none; transition: border-color .2s; background: white;
+  }
+  .form-group input:focus, .form-group select:focus { border-color: var(--terracotta); }
+  .payment-methods { display: flex; gap: 10px; margin-bottom: 20px; }
+  .pay-method {
+    flex: 1; padding: 12px 8px; border: 2px solid var(--light-border);
+    border-radius: 10px; text-align: center; cursor: pointer;
+    font-size: 0.83rem; font-weight: 500; color: var(--mid);
+    transition: all .2s;
+  }
+  .pay-method.selected { border-color: var(--terracotta); color: var(--terracotta); background: #FFF0E8; }
+  .pay-method div { font-size: 1.4rem; margin-bottom: 4px; }
+  .order-summary { background: var(--cream); border-radius: 12px; padding: 16px; margin-bottom: 20px; }
+  .order-summary h3 { font-size: 0.9rem; font-weight: 600; margin-bottom: 10px; }
+  .order-line { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--mid); margin-bottom: 4px; }
+  .order-total { display: flex; justify-content: space-between; font-weight: 600; font-size: 0.95rem; border-top: 1px solid var(--light-border); padding-top: 8px; margin-top: 8px; }
+  .pay-btn {
+    width: 100%; background: var(--terracotta); color: white;
+    border: none; border-radius: 24px; padding: 15px;
+    font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 500;
+    cursor: pointer; transition: background .2s; margin-top: 6px;
+  }
+  .pay-btn:hover { background: var(--terracotta-dark); }
+  .modal-close-btn {
+    position: absolute; top: 16px; right: 16px;
+    background: none; border: none; font-size: 1.5rem;
+    cursor: pointer; color: var(--mid);
+  }
+  .secure-badge { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 0.78rem; color: var(--mid); margin-top: 12px; }
+
+  /* SUCCESS */
+  .success-modal { text-align: center; padding: 10px 0; }
+  .success-icon { font-size: 4rem; margin-bottom: 16px; }
+  .success-modal h2 { font-family: 'Playfair Display', serif; margin-bottom: 10px; }
+  .success-modal p { color: var(--mid); margin-bottom: 24px; }
+
+  /* TOAST */
+  .toast {
+    position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%) translateY(80px);
+    background: var(--charcoal); color: white;
+    padding: 12px 24px; border-radius: 24px;
+    font-size: 0.9rem; z-index: 500;
+    transition: transform .3s; pointer-events: none;
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); }
+
+  @media (max-width: 768px) {
+    .hero { flex-direction: column; text-align: center; padding: 50px 5%; }
+    .hero-art { flex: 0 0 220px; width: 220px; height: 220px; font-size: 5rem; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .hero p { max-width: 100%; }
+    nav { padding: 0 4%; }
+    .nav-links { display: none; }
+    .stats-bar { gap: 2rem; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="logo" href="file:///C:/Users/DELL/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/72A3E47D1F640DD2DF55A402DC4E264D94D72A26/transfers/2026-21/index.html#">Loopy <span>Yarns</span></a>
+  <ul class="nav-links">
+    <li><a href="file:///C:/Users/DELL/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/72A3E47D1F640DD2DF55A402DC4E264D94D72A26/transfers/2026-21/index.html#products">Shop</a></li>
+    <li><a href="file:///C:/Users/DELL/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/72A3E47D1F640DD2DF55A402DC4E264D94D72A26/transfers/2026-21/index.html#features">About</a></li>
+    <li><a href="file:///C:/Users/DELL/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/72A3E47D1F640DD2DF55A402DC4E264D94D72A26/transfers/2026-21/index.html#newsletter">Newsletter</a></li>
+  </ul>
+  <div class="nav-right">
+    <input class="search-box" type="text" placeholder="Search products…" id="searchInput">
+    <button class="cart-btn" onclick="openCart()">
+      🧺 Cart <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-text">
+    <span class="hero-tag">✨ Handcrafted with Love</span>
+    <h1>Beautiful<br><em>Crochet</em><br>for Every Home</h1>
+    <p>Discover our collection of handmade crochet creations — from cozy blankets to adorable amigurumi, each piece lovingly crafted by artisans.</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById(&#39;products&#39;).scrollIntoView({behavior:&#39;smooth&#39;})">Shop Now →</button>
+      <button class="btn-outline">Our Story</button>
+    </div>
+  </div>
+  <div class="hero-art">
+    🧶
+    <div class="hero-float f1">🌿 Eco Yarn</div>
+    <div class="hero-float f2">❤️ Handmade</div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat"><div class="stat-num">2,400+</div><div class="stat-label">Happy Customers</div></div>
+  <div class="stat"><div class="stat-num">35+</div><div class="stat-label">Products</div></div>
+  <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Handmade</div></div>
+  <div class="stat"><div class="stat-num">4.9★</div><div class="stat-label">Average Rating</div></div>
+</div>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="section-header">
+    <span class="section-tag">🧵 Our Collection</span>
+    <h2>Handcrafted Crochet Goods</h2>
+    <p>Every piece is made with love using premium, sustainable yarns</p>
+  </div>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterProducts(&#39;all&#39;, this)">All</button>
+    <button class="filter-btn" onclick="filterProducts(&#39;blankets&#39;, this)">Blankets</button>
+    <button class="filter-btn" onclick="filterProducts(&#39;amigurumi&#39;, this)">Amigurumi</button>
+    <button class="filter-btn" onclick="filterProducts(&#39;bags&#39;, this)">Bags</button>
+    <button class="filter-btn" onclick="filterProducts(&#39;wearables&#39;, this)">Wearables</button>
+    <button class="filter-btn" onclick="filterProducts(&#39;home&#39;, this)">Home Décor</button>
+    <button class="filter-btn" onclick="filterProducts(&#39;accessories&#39;, this)">Accessories</button>
+  </div>
+
+  <div class="product-grid" id="productGrid">
+      <div class="product-card" data-id="1" data-cat="blankets">
+        <div class="product-img" style="background:#FFF0E8">
+          🌈
+          <span class="badge bestseller">Best Seller</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(1, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">blankets</div>
+          <div class="product-name">Rainbow Granny Square Blanket</div>
+          <div class="product-desc">Vibrant, colorful granny squares stitched together into a cozy masterpiece.</div>
+          <div class="stars">★★★★½ <span>(142)</span></div>
+          <div class="product-footer">
+            <div class="price">₹2,499</div>
+            <button class="add-btn" id="addbtn-1" onclick="addToCart(1)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="2" data-cat="blankets">
+        <div class="product-img" style="background:#FDEEDD">
+          🧶
+          <span class="badge sale">Sale</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(2, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">blankets</div>
+          <div class="product-name">Boho Chunky Throw Blanket</div>
+          <div class="product-desc">Thick chunky yarn in natural tones. Perfect for sofa evenings.</div>
+          <div class="stars">★★★★½ <span>(98)</span></div>
+          <div class="product-footer">
+            <div class="price"><span class="original">₹2,299</span>₹1,899</div>
+            <button class="add-btn" id="addbtn-2" onclick="addToCart(2)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="3" data-cat="blankets">
+        <div class="product-img" style="background:#E8F5E9">
+          🦄
+          <span class="badge new">New</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(3, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">blankets</div>
+          <div class="product-name">Baby Unicorn Blanket</div>
+          <div class="product-desc">Soft pastel unicorn-themed blanket, ideal for newborns.</div>
+          <div class="stars">★★★★½ <span>(211)</span></div>
+          <div class="product-footer">
+            <div class="price">₹1,599</div>
+            <button class="add-btn" id="addbtn-3" onclick="addToCart(3)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="4" data-cat="blankets">
+        <div class="product-img" style="background:#EDE7F6">
+          🎨
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(4, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">blankets</div>
+          <div class="product-name">Striped Cotton Lap Blanket</div>
+          <div class="product-desc">Lightweight cotton blanket in earthy stripes, machine washable.</div>
+          <div class="stars">★★★★½ <span>(67)</span></div>
+          <div class="product-footer">
+            <div class="price">₹1,299</div>
+            <button class="add-btn" id="addbtn-4" onclick="addToCart(4)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="5" data-cat="blankets">
+        <div class="product-img" style="background:#E3F2FD">
+          ❄️
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(5, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">blankets</div>
+          <div class="product-name">Cozy Winter Woven Blanket</div>
+          <div class="product-desc">Double-layered warmth with a beautiful textured weave.</div>
+          <div class="stars">★★★★½ <span>(83)</span></div>
+          <div class="product-footer">
+            <div class="price">₹2,199</div>
+            <button class="add-btn" id="addbtn-5" onclick="addToCart(5)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="6" data-cat="amigurumi">
+        <div class="product-img" style="background:#FFF3E0">
+          🧸
+          <span class="badge bestseller">Best Seller</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(6, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">amigurumi</div>
+          <div class="product-name">Teddy Bear Amigurumi</div>
+          <div class="product-desc">Classic soft teddy bear, child-safe stuffing, 15cm tall.</div>
+          <div class="stars">★★★★★ <span>(320)</span></div>
+          <div class="product-footer">
+            <div class="price">₹649</div>
+            <button class="add-btn" id="addbtn-6" onclick="addToCart(6)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="7" data-cat="amigurumi">
+        <div class="product-img" style="background:#FCE4EC">
+          🦕
+          <span class="badge sale">Sale</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(7, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">amigurumi</div>
+          <div class="product-name">Mini Dinosaur Set (3 pcs)</div>
+          <div class="product-desc">T-Rex, Triceratops, and Brachiosaurus in a gift-ready set.</div>
+          <div class="stars">★★★★½ <span>(186)</span></div>
+          <div class="product-footer">
+            <div class="price"><span class="original">₹1,499</span>₹1,199</div>
+            <button class="add-btn" id="addbtn-7" onclick="addToCart(7)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="8" data-cat="amigurumi">
+        <div class="product-img" style="background:#F3E5F5">
+          🐰
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(8, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">amigurumi</div>
+          <div class="product-name">Bunny Rabbit Amigurumi</div>
+          <div class="product-desc">Floppy-eared bunny with a bow tie. Adorable desk companion.</div>
+          <div class="stars">★★★★½ <span>(254)</span></div>
+          <div class="product-footer">
+            <div class="price">₹549</div>
+            <button class="add-btn" id="addbtn-8" onclick="addToCart(8)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="9" data-cat="amigurumi">
+        <div class="product-img" style="background:#E8EAF6">
+          🐠
+          <span class="badge new">New</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(9, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">amigurumi</div>
+          <div class="product-name">Ocean Friends Set (5 pcs)</div>
+          <div class="product-desc">Fish, octopus, crab, starfish &amp; seahorse. Perfect for little ones.</div>
+          <div class="stars">★★★★½ <span>(112)</span></div>
+          <div class="product-footer">
+            <div class="price">₹1,799</div>
+            <button class="add-btn" id="addbtn-9" onclick="addToCart(9)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="10" data-cat="amigurumi">
+        <div class="product-img" style="background:#E0F7FA">
+          🌵
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(10, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">amigurumi</div>
+          <div class="product-name">Cactus Plant Amigurumi</div>
+          <div class="product-desc">Zero maintenance! A cute crocheted cactus for your windowsill.</div>
+          <div class="stars">★★★★½ <span>(89)</span></div>
+          <div class="product-footer">
+            <div class="price">₹449</div>
+            <button class="add-btn" id="addbtn-10" onclick="addToCart(10)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="11" data-cat="amigurumi">
+        <div class="product-img" style="background:#FFF0E8">
+          🦥
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(11, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">amigurumi</div>
+          <div class="product-name">Sloth Amigurumi</div>
+          <div class="product-desc">Hanging sloth with poseable arms. Perfect for bookshelf décor.</div>
+          <div class="stars">★★★★½ <span>(143)</span></div>
+          <div class="product-footer">
+            <div class="price">₹699</div>
+            <button class="add-btn" id="addbtn-11" onclick="addToCart(11)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="12" data-cat="amigurumi">
+        <div class="product-img" style="background:#FDEEDD">
+          🥑
+          <span class="badge new">New</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(12, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">amigurumi</div>
+          <div class="product-name">Avocado Toast Amigurumi</div>
+          <div class="product-desc">Trendy avo on toast, complete with tiny smiley face!</div>
+          <div class="stars">★★★★½ <span>(201)</span></div>
+          <div class="product-footer">
+            <div class="price">₹399</div>
+            <button class="add-btn" id="addbtn-12" onclick="addToCart(12)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="13" data-cat="bags">
+        <div class="product-img" style="background:#E8F5E9">
+          👜
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(13, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">bags</div>
+          <div class="product-name">Market Tote Bag</div>
+          <div class="product-desc">Sturdy cotton tote with open weave design. Holds groceries beautifully.</div>
+          <div class="stars">★★★★½ <span>(167)</span></div>
+          <div class="product-footer">
+            <div class="price">₹899</div>
+            <button class="add-btn" id="addbtn-13" onclick="addToCart(13)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="14" data-cat="bags">
+        <div class="product-img" style="background:#EDE7F6">
+          🏖️
+          <span class="badge sale">Sale</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(14, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">bags</div>
+          <div class="product-name">Boho Beach Bag</div>
+          <div class="product-desc">Large structured bag in natural jute yarn. Summer essential.</div>
+          <div class="stars">★★★★½ <span>(94)</span></div>
+          <div class="product-footer">
+            <div class="price"><span class="original">₹1,499</span>₹1,199</div>
+            <button class="add-btn" id="addbtn-14" onclick="addToCart(14)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="15" data-cat="bags">
+        <div class="product-img" style="background:#E3F2FD">
+          🎒
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(15, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">bags</div>
+          <div class="product-name">Mini Crossbody Bag</div>
+          <div class="product-desc">Compact crossbody with adjustable strap. Fits phone, keys &amp; cards.</div>
+          <div class="stars">★★★★½ <span>(128)</span></div>
+          <div class="product-footer">
+            <div class="price">₹799</div>
+            <button class="add-btn" id="addbtn-15" onclick="addToCart(15)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="16" data-cat="bags">
+        <div class="product-img" style="background:#FFF3E0">
+          🌸
+          <span class="badge new">New</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(16, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">bags</div>
+          <div class="product-name">Flower Market Basket</div>
+          <div class="product-desc">Round wicker-style crochet basket with floral motifs.</div>
+          <div class="stars">★★★★½ <span>(73)</span></div>
+          <div class="product-footer">
+            <div class="price">₹1,099</div>
+            <button class="add-btn" id="addbtn-16" onclick="addToCart(16)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="17" data-cat="bags">
+        <div class="product-img" style="background:#FCE4EC">
+          🎨
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(17, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">bags</div>
+          <div class="product-name">Granny Square Backpack</div>
+          <div class="product-desc">Colorful square patchwork backpack with zipper closure.</div>
+          <div class="stars">★★★★½ <span>(55)</span></div>
+          <div class="product-footer">
+            <div class="price">₹1,599</div>
+            <button class="add-btn" id="addbtn-17" onclick="addToCart(17)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="18" data-cat="wearables">
+        <div class="product-img" style="background:#F3E5F5">
+          🧥
+          <span class="badge sale">Sale</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(18, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">wearables</div>
+          <div class="product-name">Chunky Knit Cardigan</div>
+          <div class="product-desc">Oversized chunky cardigan in oatmeal. Warm, stylish and handmade.</div>
+          <div class="stars">★★★★½ <span>(87)</span></div>
+          <div class="product-footer">
+            <div class="price"><span class="original">₹3,599</span>₹2,999</div>
+            <button class="add-btn" id="addbtn-18" onclick="addToCart(18)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="19" data-cat="wearables">
+        <div class="product-img" style="background:#E8EAF6">
+          👒
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(19, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">wearables</div>
+          <div class="product-name">Boho Sun Hat</div>
+          <div class="product-desc">Wide-brim sun hat in natural cotton. Keeps you cool and stylish.</div>
+          <div class="stars">★★★★½ <span>(142)</span></div>
+          <div class="product-footer">
+            <div class="price">₹799</div>
+            <button class="add-btn" id="addbtn-19" onclick="addToCart(19)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="20" data-cat="wearables">
+        <div class="product-img" style="background:#E0F7FA">
+          🎩
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(20, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">wearables</div>
+          <div class="product-name">Crochet Bucket Hat</div>
+          <div class="product-desc">Trendy bucket hat in pastel cotton. One size fits all.</div>
+          <div class="stars">★★★★½ <span>(96)</span></div>
+          <div class="product-footer">
+            <div class="price">₹699</div>
+            <button class="add-btn" id="addbtn-20" onclick="addToCart(20)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="21" data-cat="wearables">
+        <div class="product-img" style="background:#FFF0E8">
+          🧤
+          <span class="badge bestseller">Best Seller</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(21, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">wearables</div>
+          <div class="product-name">Fingerless Gloves</div>
+          <div class="product-desc">Cozy fingerless gloves in merino wool blend. Perfect for typing!</div>
+          <div class="stars">★★★★½ <span>(203)</span></div>
+          <div class="product-footer">
+            <div class="price">₹549</div>
+            <button class="add-btn" id="addbtn-21" onclick="addToCart(21)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="22" data-cat="wearables">
+        <div class="product-img" style="background:#FDEEDD">
+          🎿
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(22, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">wearables</div>
+          <div class="product-name">Cable Knit Beanie</div>
+          <div class="product-desc">Classic cable pattern beanie in chunky wool. Unisex design.</div>
+          <div class="stars">★★★★½ <span>(318)</span></div>
+          <div class="product-footer">
+            <div class="price">₹499</div>
+            <button class="add-btn" id="addbtn-22" onclick="addToCart(22)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="23" data-cat="wearables">
+        <div class="product-img" style="background:#E8F5E9">
+          🌺
+          <span class="badge new">New</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(23, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">wearables</div>
+          <div class="product-name">Floral Crop Top</div>
+          <div class="product-desc">Hand-crocheted floral crop top. Perfect for summer festivals.</div>
+          <div class="stars">★★★★½ <span>(61)</span></div>
+          <div class="product-footer">
+            <div class="price">₹1,199</div>
+            <button class="add-btn" id="addbtn-23" onclick="addToCart(23)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="24" data-cat="home">
+        <div class="product-img" style="background:#EDE7F6">
+          🪴
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(24, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">home</div>
+          <div class="product-name">Hanging Plant Pot Holder</div>
+          <div class="product-desc">Macramé-style crochet plant hanger. Holds pots up to 15cm.</div>
+          <div class="stars">★★★★½ <span>(267)</span></div>
+          <div class="product-footer">
+            <div class="price">₹399</div>
+            <button class="add-btn" id="addbtn-24" onclick="addToCart(24)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="25" data-cat="home">
+        <div class="product-img" style="background:#E3F2FD">
+          🔵
+          <span class="badge sale">Sale</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(25, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">home</div>
+          <div class="product-name">Round Braided Rug</div>
+          <div class="product-desc">Chunky braided rug in earthy tones. 60cm diameter.</div>
+          <div class="stars">★★★★½ <span>(78)</span></div>
+          <div class="product-footer">
+            <div class="price"><span class="original">₹2,199</span>₹1,799</div>
+            <button class="add-btn" id="addbtn-25" onclick="addToCart(25)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="26" data-cat="home">
+        <div class="product-img" style="background:#FFF3E0">
+          🎑
+          <span class="badge new">New</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(26, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">home</div>
+          <div class="product-name">Boho Wall Hanging</div>
+          <div class="product-desc">Fringe wall hanging with geometric crochet patterns.</div>
+          <div class="stars">★★★★½ <span>(134)</span></div>
+          <div class="product-footer">
+            <div class="price">₹1,299</div>
+            <button class="add-btn" id="addbtn-26" onclick="addToCart(26)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="27" data-cat="home">
+        <div class="product-img" style="background:#FCE4EC">
+          🛋️
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(27, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">home</div>
+          <div class="product-name">Crochet Cushion Cover</div>
+          <div class="product-desc">45x45cm cushion cover in textured popcorn stitch.</div>
+          <div class="stars">★★★★½ <span>(109)</span></div>
+          <div class="product-footer">
+            <div class="price">₹699</div>
+            <button class="add-btn" id="addbtn-27" onclick="addToCart(27)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="28" data-cat="home">
+        <div class="product-img" style="background:#F3E5F5">
+          🍽️
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(28, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">home</div>
+          <div class="product-name">Table Runner Set</div>
+          <div class="product-desc">Boho table runner in natural cotton. 120cm length.</div>
+          <div class="stars">★★★★½ <span>(55)</span></div>
+          <div class="product-footer">
+            <div class="price">₹999</div>
+            <button class="add-btn" id="addbtn-28" onclick="addToCart(28)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="29" data-cat="home">
+        <div class="product-img" style="background:#E8EAF6">
+          🕯️
+          <span class="badge bestseller">Best Seller</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(29, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">home</div>
+          <div class="product-name">Candle Jar Cozy</div>
+          <div class="product-desc">Wrap any jar candle in this cozy crochet sleeve. Set of 3.</div>
+          <div class="stars">★★★★½ <span>(189)</span></div>
+          <div class="product-footer">
+            <div class="price">₹299</div>
+            <button class="add-btn" id="addbtn-29" onclick="addToCart(29)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="30" data-cat="accessories">
+        <div class="product-img" style="background:#E0F7FA">
+          💜
+          <span class="badge bestseller">Best Seller</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(30, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">accessories</div>
+          <div class="product-name">Scrunchie Set (5 pcs)</div>
+          <div class="product-desc">Chunky crochet scrunchies in assorted pastels. Hair-friendly.</div>
+          <div class="stars">★★★★½ <span>(401)</span></div>
+          <div class="product-footer">
+            <div class="price">₹349</div>
+            <button class="add-btn" id="addbtn-30" onclick="addToCart(30)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="31" data-cat="accessories">
+        <div class="product-img" style="background:#FFF0E8">
+          ✨
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(31, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">accessories</div>
+          <div class="product-name">Boho Anklet</div>
+          <div class="product-desc">Delicate beaded crochet anklet. Adjustable length.</div>
+          <div class="stars">★★★★½ <span>(176)</span></div>
+          <div class="product-footer">
+            <div class="price">₹249</div>
+            <button class="add-btn" id="addbtn-31" onclick="addToCart(31)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="32" data-cat="accessories">
+        <div class="product-img" style="background:#FDEEDD">
+          🌸
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(32, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">accessories</div>
+          <div class="product-name">Flower Hair Clip</div>
+          <div class="product-desc">Handmade crochet flower on a snap clip. Set of 2.</div>
+          <div class="stars">★★★★½ <span>(223)</span></div>
+          <div class="product-footer">
+            <div class="price">₹199</div>
+            <button class="add-btn" id="addbtn-32" onclick="addToCart(32)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="33" data-cat="accessories">
+        <div class="product-img" style="background:#E8F5E9">
+          🐻
+          <span class="badge new">New</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(33, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">accessories</div>
+          <div class="product-name">Keychain Charm (Bear)</div>
+          <div class="product-desc">Mini crocheted bear keychain. Great for bags and keys.</div>
+          <div class="stars">★★★★½ <span>(312)</span></div>
+          <div class="product-footer">
+            <div class="price">₹179</div>
+            <button class="add-btn" id="addbtn-33" onclick="addToCart(33)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="34" data-cat="accessories">
+        <div class="product-img" style="background:#EDE7F6">
+          📱
+          
+          <button class="wishlist-btn " onclick="toggleWishlist(34, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">accessories</div>
+          <div class="product-name">Phone Case (Woven)</div>
+          <div class="product-desc">Crochet phone sleeve in boho pattern. Fits most phones.</div>
+          <div class="stars">★★★★½ <span>(44)</span></div>
+          <div class="product-footer">
+            <div class="price">₹599</div>
+            <button class="add-btn" id="addbtn-34" onclick="addToCart(34)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card" data-id="35" data-cat="accessories">
+        <div class="product-img" style="background:#E3F2FD">
+          💫
+          <span class="badge sale">Sale</span>
+          <button class="wishlist-btn " onclick="toggleWishlist(35, this)" title="Wishlist">
+            🤍
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">accessories</div>
+          <div class="product-name">Bracelet Bundle (3 pcs)</div>
+          <div class="product-desc">Bohemian crochet bracelets in earth tones. Stackable style.</div>
+          <div class="stars">★★★★½ <span>(138)</span></div>
+          <div class="product-footer">
+            <div class="price"><span class="original">₹599</span>₹449</div>
+            <button class="add-btn" id="addbtn-35" onclick="addToCart(35)">Add to Cart</button>
+          </div>
+        </div>
+      </div></div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="section-header">
+    <span class="section-tag">💛 Why Choose Us</span>
+    <h2>Made with Care, Delivered with Joy</h2>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">🌿</div>
+      <h3>Eco-Friendly Yarn</h3>
+      <p>We use only sustainable, ethically sourced yarns that are safe for your family and the planet.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">👐</div>
+      <h3>100% Handmade</h3>
+      <p>Every item is crafted by hand by our skilled artisans, ensuring unique, high-quality pieces.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📦</div>
+      <h3>Free Shipping</h3>
+      <p>Enjoy free shipping on all orders over ₹999. Fast and careful packaging to keep your items safe.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔄</div>
+      <h3>Easy Returns</h3>
+      <p>Not happy with your order? Return it within 30 days for a full refund, no questions asked.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🎁</div>
+      <h3>Gift Wrapping</h3>
+      <p>Add a personal touch with our beautiful gift wrapping service, perfect for any occasion.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">💬</div>
+      <h3>Custom Orders</h3>
+      <p>Want something unique? We love custom orders — just reach out and we'll create it for you!</p>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<div class="newsletter" id="newsletter">
+  <h2>Get 15% Off Your First Order</h2>
+  <p>Join our community of crochet lovers and be the first to know about new drops and exclusive offers.</p>
+  <div class="newsletter-form">
+    <input type="email" placeholder="Enter your email address">
+    <button onclick="alert(&#39;Thank you! Your 15% discount code: YARN15&#39;)">Subscribe →</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>Loopy Yarns</h3>
+      <p>Handcrafted crochet goods made with love, sustainable yarn, and a whole lot of heart. Each piece tells a story.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li>Blankets</li>
+        <li>Amigurumi</li>
+        <li>Bags &amp; Totes</li>
+        <li>Wearables</li>
+        <li>Home Décor</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul>
+        <li>FAQs</li>
+        <li>Shipping Info</li>
+        <li>Return Policy</li>
+        <li>Contact Us</li>
+        <li>Track Order</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Follow Us</h4>
+      <ul>
+        <li>Instagram</li>
+        <li>Pinterest</li>
+        <li>Facebook</li>
+        <li>YouTube</li>
+        <li>Etsy Shop</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2024 Loopy Yarns. All rights reserved. Made with 🧶 and love.</div>
+</footer>
+
+<!-- CART SIDEBAR -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h2>🧺 Your Cart</h2>
+    <button class="close-btn" onclick="closeCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer" id="cartFooter"></div>
+</div>
+
+<!-- PAYMENT MODAL -->
+<div class="modal-overlay" id="paymentModal">
+  <div class="modal" id="modalContent">
+    <button class="modal-close-btn" onclick="closePayment()">✕</button>
+    <!-- content injected by JS -->
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+const PRODUCTS = [
+  { id:1, name:"Rainbow Granny Square Blanket", category:"blankets", emoji:"🌈", price:2499, rating:4.9, reviews:142, desc:"Vibrant, colorful granny squares stitched together into a cozy masterpiece.", badge:"bestseller" },
+  { id:2, name:"Boho Chunky Throw Blanket", category:"blankets", emoji:"🧶", price:1899, originalPrice:2299, rating:4.8, reviews:98, desc:"Thick chunky yarn in natural tones. Perfect for sofa evenings.", badge:"sale" },
+  { id:3, name:"Baby Unicorn Blanket", category:"blankets", emoji:"🦄", price:1599, rating:4.9, reviews:211, desc:"Soft pastel unicorn-themed blanket, ideal for newborns.", badge:"new" },
+  { id:4, name:"Striped Cotton Lap Blanket", category:"blankets", emoji:"🎨", price:1299, rating:4.7, reviews:67, desc:"Lightweight cotton blanket in earthy stripes, machine washable." },
+  { id:5, name:"Cozy Winter Woven Blanket", category:"blankets", emoji:"❄️", price:2199, rating:4.8, reviews:83, desc:"Double-layered warmth with a beautiful textured weave." },
+
+  { id:6, name:"Teddy Bear Amigurumi", category:"amigurumi", emoji:"🧸", price:649, rating:5.0, reviews:320, desc:"Classic soft teddy bear, child-safe stuffing, 15cm tall.", badge:"bestseller" },
+  { id:7, name:"Mini Dinosaur Set (3 pcs)", category:"amigurumi", emoji:"🦕", price:1199, originalPrice:1499, rating:4.9, reviews:186, desc:"T-Rex, Triceratops, and Brachiosaurus in a gift-ready set.", badge:"sale" },
+  { id:8, name:"Bunny Rabbit Amigurumi", category:"amigurumi", emoji:"🐰", price:549, rating:4.8, reviews:254, desc:"Floppy-eared bunny with a bow tie. Adorable desk companion." },
+  { id:9, name:"Ocean Friends Set (5 pcs)", category:"amigurumi", emoji:"🐠", price:1799, rating:4.9, reviews:112, desc:"Fish, octopus, crab, starfish & seahorse. Perfect for little ones.", badge:"new" },
+  { id:10, name:"Cactus Plant Amigurumi", category:"amigurumi", emoji:"🌵", price:449, rating:4.7, reviews:89, desc:"Zero maintenance! A cute crocheted cactus for your windowsill." },
+  { id:11, name:"Sloth Amigurumi", category:"amigurumi", emoji:"🦥", price:699, rating:4.9, reviews:143, desc:"Hanging sloth with poseable arms. Perfect for bookshelf décor." },
+  { id:12, name:"Avocado Toast Amigurumi", category:"amigurumi", emoji:"🥑", price:399, rating:4.8, reviews:201, desc:"Trendy avo on toast, complete with tiny smiley face!", badge:"new" },
+
+  { id:13, name:"Market Tote Bag", category:"bags", emoji:"👜", price:899, rating:4.8, reviews:167, desc:"Sturdy cotton tote with open weave design. Holds groceries beautifully." },
+  { id:14, name:"Boho Beach Bag", category:"bags", emoji:"🏖️", price:1199, originalPrice:1499, rating:4.7, reviews:94, desc:"Large structured bag in natural jute yarn. Summer essential.", badge:"sale" },
+  { id:15, name:"Mini Crossbody Bag", category:"bags", emoji:"🎒", price:799, rating:4.9, reviews:128, desc:"Compact crossbody with adjustable strap. Fits phone, keys & cards." },
+  { id:16, name:"Flower Market Basket", category:"bags", emoji:"🌸", price:1099, rating:4.8, reviews:73, desc:"Round wicker-style crochet basket with floral motifs.", badge:"new" },
+  { id:17, name:"Granny Square Backpack", category:"bags", emoji:"🎨", price:1599, rating:4.7, reviews:55, desc:"Colorful square patchwork backpack with zipper closure." },
+
+  { id:18, name:"Chunky Knit Cardigan", category:"wearables", emoji:"🧥", price:2999, originalPrice:3599, rating:4.9, reviews:87, desc:"Oversized chunky cardigan in oatmeal. Warm, stylish and handmade.", badge:"sale" },
+  { id:19, name:"Boho Sun Hat", category:"wearables", emoji:"👒", price:799, rating:4.8, reviews:142, desc:"Wide-brim sun hat in natural cotton. Keeps you cool and stylish." },
+  { id:20, name:"Crochet Bucket Hat", category:"wearables", emoji:"🎩", price:699, rating:4.7, reviews:96, desc:"Trendy bucket hat in pastel cotton. One size fits all." },
+  { id:21, name:"Fingerless Gloves", category:"wearables", emoji:"🧤", price:549, rating:4.8, reviews:203, desc:"Cozy fingerless gloves in merino wool blend. Perfect for typing!", badge:"bestseller" },
+  { id:22, name:"Cable Knit Beanie", category:"wearables", emoji:"🎿", price:499, rating:4.9, reviews:318, desc:"Classic cable pattern beanie in chunky wool. Unisex design." },
+  { id:23, name:"Floral Crop Top", category:"wearables", emoji:"🌺", price:1199, rating:4.6, reviews:61, desc:"Hand-crocheted floral crop top. Perfect for summer festivals.", badge:"new" },
+
+  { id:24, name:"Hanging Plant Pot Holder", category:"home", emoji:"🪴", price:399, rating:4.9, reviews:267, desc:"Macramé-style crochet plant hanger. Holds pots up to 15cm." },
+  { id:25, name:"Round Braided Rug", category:"home", emoji:"🔵", price:1799, originalPrice:2199, rating:4.7, reviews:78, desc:"Chunky braided rug in earthy tones. 60cm diameter.", badge:"sale" },
+  { id:26, name:"Boho Wall Hanging", category:"home", emoji:"🎑", price:1299, rating:4.8, reviews:134, desc:"Fringe wall hanging with geometric crochet patterns.", badge:"new" },
+  { id:27, name:"Crochet Cushion Cover", category:"home", emoji:"🛋️", price:699, rating:4.7, reviews:109, desc:"45x45cm cushion cover in textured popcorn stitch." },
+  { id:28, name:"Table Runner Set", category:"home", emoji:"🍽️", price:999, rating:4.8, reviews:55, desc:"Boho table runner in natural cotton. 120cm length." },
+  { id:29, name:"Candle Jar Cozy", category:"home", emoji:"🕯️", price:299, rating:4.9, reviews:189, desc:"Wrap any jar candle in this cozy crochet sleeve. Set of 3.", badge:"bestseller" },
+
+  { id:30, name:"Scrunchie Set (5 pcs)", category:"accessories", emoji:"💜", price:349, rating:4.9, reviews:401, desc:"Chunky crochet scrunchies in assorted pastels. Hair-friendly.", badge:"bestseller" },
+  { id:31, name:"Boho Anklet", category:"accessories", emoji:"✨", price:249, rating:4.8, reviews:176, desc:"Delicate beaded crochet anklet. Adjustable length." },
+  { id:32, name:"Flower Hair Clip", category:"accessories", emoji:"🌸", price:199, rating:4.7, reviews:223, desc:"Handmade crochet flower on a snap clip. Set of 2." },
+  { id:33, name:"Keychain Charm (Bear)", category:"accessories", emoji:"🐻", price:179, rating:4.9, reviews:312, desc:"Mini crocheted bear keychain. Great for bags and keys.", badge:"new" },
+  { id:34, name:"Phone Case (Woven)", category:"accessories", emoji:"📱", price:599, rating:4.6, reviews:44, desc:"Crochet phone sleeve in boho pattern. Fits most phones." },
+  { id:35, name:"Bracelet Bundle (3 pcs)", category:"accessories", emoji:"💫", price:449, originalPrice:599, rating:4.8, reviews:138, desc:"Bohemian crochet bracelets in earth tones. Stackable style.", badge:"sale" },
+];
+
+// Background colors for product images
+const IMG_BG = [
+  "#FFF0E8","#FDEEDD","#E8F5E9","#EDE7F6","#E3F2FD",
+  "#FFF3E0","#FCE4EC","#F3E5F5","#E8EAF6","#E0F7FA"
+];
+
+let cart = [];
+let wishlist = new Set();
+
+function renderProducts(list) {
+  const grid = document.getElementById('productGrid');
+  grid.innerHTML = '';
+  list.forEach((p, i) => {
+    const bg = IMG_BG[i % IMG_BG.length];
+    const stars = '★'.repeat(Math.floor(p.rating)) + (p.rating % 1 ? '½' : '');
+    const badgeHTML = p.badge ? `<span class="badge ${p.badge}">${p.badge === 'bestseller' ? 'Best Seller' : p.badge === 'sale' ? 'Sale' : 'New'}</span>` : '';
+    const priceHTML = p.originalPrice
+      ? `<span class="original">₹${p.originalPrice.toLocaleString('en-IN')}</span>₹${p.price.toLocaleString('en-IN')}`
+      : `₹${p.price.toLocaleString('en-IN')}`;
+    grid.innerHTML += `
+      <div class="product-card" data-id="${p.id}" data-cat="${p.category}">
+        <div class="product-img" style="background:${bg}">
+          ${p.emoji}
+          ${badgeHTML}
+          <button class="wishlist-btn ${wishlist.has(p.id)?'liked':''}" onclick="toggleWishlist(${p.id}, this)" title="Wishlist">
+            ${wishlist.has(p.id) ? '❤️' : '🤍'}
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-cat">${p.category}</div>
+          <div class="product-name">${p.name}</div>
+          <div class="product-desc">${p.desc}</div>
+          <div class="stars">${stars} <span>(${p.reviews})</span></div>
+          <div class="product-footer">
+            <div class="price">${priceHTML}</div>
+            <button class="add-btn" id="addbtn-${p.id}" onclick="addToCart(${p.id})">Add to Cart</button>
+          </div>
+        </div>
+      </div>`;
+  });
+}
+
+function filterProducts(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const filtered = cat === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.category === cat);
+  renderProducts(filtered);
+}
+
+document.getElementById('searchInput').addEventListener('input', function() {
+  const q = this.value.toLowerCase();
+  const filtered = PRODUCTS.filter(p => p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q));
+  renderProducts(filtered);
+});
+
+function toggleWishlist(id, btn) {
+  if (wishlist.has(id)) { wishlist.delete(id); btn.textContent = '🤍'; btn.classList.remove('liked'); showToast('Removed from wishlist'); }
+  else { wishlist.add(id); btn.textContent = '❤️'; btn.classList.add('liked'); showToast('Added to wishlist ❤️'); }
+}
+
+function addToCart(id) {
+  const p = PRODUCTS.find(x => x.id === id);
+  const existing = cart.find(x => x.id === id);
+  if (existing) { existing.qty++; }
+  else { cart.push({...p, qty: 1}); }
+  updateCartCount();
+  showToast(`${p.emoji} "${p.name}" added to cart!`);
+  const btn = document.getElementById('addbtn-' + id);
+  if (btn) { btn.textContent = '✓ Added'; btn.classList.add('added'); setTimeout(() => { btn.textContent = 'Add to Cart'; btn.classList.remove('added'); }, 1500); }
+}
+
+function updateCartCount() {
+  const total = cart.reduce((s, i) => s + i.qty, 0);
+  document.getElementById('cartCount').textContent = total;
+}
+
+function openCart() {
+  document.getElementById('cartOverlay').classList.add('open');
+  document.getElementById('cartSidebar').classList.add('open');
+  renderCart();
+}
+function closeCart() {
+  document.getElementById('cartOverlay').classList.remove('open');
+  document.getElementById('cartSidebar').classList.remove('open');
+}
+
+function renderCart() {
+  const itemsEl = document.getElementById('cartItems');
+  const footerEl = document.getElementById('cartFooter');
+  if (cart.length === 0) {
+    itemsEl.innerHTML = `<div class="empty-cart"><div>🛒</div><p>Your cart is empty</p><p style="font-size:0.85rem;margin-top:6px">Add some beautiful crochet items!</p></div>`;
+    footerEl.innerHTML = '';
+    return;
+  }
+  itemsEl.innerHTML = cart.map(item => `
+    <div class="cart-item">
+      <div class="cart-item-img">${item.emoji}</div>
+      <div class="cart-item-info">
+        <div class="cart-item-name">${item.name}</div>
+        <div class="cart-item-price">₹${item.price.toLocaleString('en-IN')}</div>
+        <div class="qty-control">
+          <button class="qty-btn" onclick="changeQty(${item.id}, -1)">−</button>
+          <span class="qty-num">${item.qty}</span>
+          <button class="qty-btn" onclick="changeQty(${item.id}, 1)">+</button>
+        </div>
+      </div>
+      <button class="remove-item" onclick="removeItem(${item.id})" title="Remove">✕</button>
+    </div>`).join('');
+
+  const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+  const shipping = subtotal >= 999 ? 0 : 99;
+  const total = subtotal + shipping;
+  footerEl.innerHTML = `
+    <div class="cart-totals">
+      <div class="cart-row"><span>Subtotal</span><span>₹${subtotal.toLocaleString('en-IN')}</span></div>
+      <div class="cart-row"><span>Shipping</span><span>${shipping === 0 ? 'FREE 🎉' : '₹'+shipping}</span></div>
+      <div class="cart-row total"><span>Total</span><span>₹${total.toLocaleString('en-IN')}</span></div>
+    </div>
+    <button class="checkout-btn" onclick="openPayment()">Proceed to Checkout →</button>`;
+}
+
+function changeQty(id, delta) {
+  const item = cart.find(x => x.id === id);
+  if (!item) return;
+  item.qty += delta;
+  if (item.qty <= 0) cart = cart.filter(x => x.id !== id);
+  updateCartCount();
+  renderCart();
+}
+function removeItem(id) {
+  cart = cart.filter(x => x.id !== id);
+  updateCartCount();
+  renderCart();
+}
+
+function openPayment() {
+  closeCart();
+  const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+  const shipping = subtotal >= 999 ? 0 : 99;
+  const total = subtotal + shipping;
+  const orderLines = cart.map(i => `<div class="order-line"><span>${i.emoji} ${i.name} ×${i.qty}</span><span>₹${(i.price*i.qty).toLocaleString('en-IN')}</span></div>`).join('');
+  document.getElementById('modalContent').innerHTML = `
+    <button class="modal-close-btn" onclick="closePayment()">✕</button>
+    <h2>Secure Checkout</h2>
+    <p class="modal-subtitle">Complete your order below</p>
+    <div class="order-summary">
+      <h3>Order Summary</h3>
+      ${orderLines}
+      <div class="order-line"><span>Shipping</span><span>${shipping===0?'FREE':'₹'+shipping}</span></div>
+      <div class="order-total"><span>Total</span><span>₹${total.toLocaleString('en-IN')}</span></div>
+    </div>
+    <h3 style="font-size:0.95rem;margin-bottom:12px;font-family:'Playfair Display',serif">Payment Method</h3>
+    <div class="payment-methods">
+      <div class="pay-method selected" onclick="selectPay(this)"><div>💳</div>Card</div>
+      <div class="pay-method" onclick="selectPay(this)"><div>📱</div>UPI</div>
+      <div class="pay-method" onclick="selectPay(this)"><div>🏦</div>Net Banking</div>
+      <div class="pay-method" onclick="selectPay(this)"><div>💵</div>COD</div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>First Name</label><input type="text" placeholder="Priya"></div>
+      <div class="form-group"><label>Last Name</label><input type="text" placeholder="Sharma"></div>
+    </div>
+    <div class="form-group"><label>Email</label><input type="email" placeholder="priya@email.com"></div>
+    <div class="form-group"><label>Phone</label><input type="tel" placeholder="+91 98765 43210"></div>
+    <div class="form-group"><label>Delivery Address</label><input type="text" placeholder="Street, Area, City, PIN"></div>
+    <div class="form-row">
+      <div class="form-group"><label>Card Number</label><input type="text" placeholder="1234 5678 9012 3456" maxlength="19"></div>
+      <div class="form-group"><label>Expiry</label><input type="text" placeholder="MM/YY" maxlength="5"></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>CVV</label><input type="text" placeholder="***" maxlength="3"></div>
+      <div class="form-group"><label>Name on Card</label><input type="text" placeholder="Priya Sharma"></div>
+    </div>
+    <button class="pay-btn" onclick="placeOrder(${total})">Pay ₹${total.toLocaleString('en-IN')} Securely →</button>
+    <div class="secure-badge">🔒 256-bit SSL Encrypted • Safe & Secure Payment</div>`;
+  document.getElementById('paymentModal').classList.add('open');
+}
+
+function selectPay(el) {
+  document.querySelectorAll('.pay-method').forEach(m => m.classList.remove('selected'));
+  el.classList.add('selected');
+}
+
+function closePayment() { document.getElementById('paymentModal').classList.remove('open'); }
+
+function placeOrder(total) {
+  const orderId = 'LY' + Math.random().toString(36).substr(2,8).toUpperCase();
+  document.getElementById('modalContent').innerHTML = `
+    <div class="success-modal">
+      <div class="success-icon">🎉</div>
+      <h2>Order Placed!</h2>
+      <p>Thank you for your order. Your handcrafted items are being lovingly prepared!</p>
+      <div style="background:var(--cream);border-radius:12px;padding:16px;margin:16px 0;font-size:0.9rem">
+        <strong>Order ID:</strong> #${orderId}<br>
+        <strong>Amount Paid:</strong> ₹${total.toLocaleString('en-IN')}<br>
+        <strong>Estimated Delivery:</strong> 5–7 business days<br>
+        <strong>Status:</strong> 🟢 Confirmed
+      </div>
+      <p style="font-size:0.85rem;color:var(--mid)">A confirmation email will be sent to you shortly.</p>
+      <button class="pay-btn" style="margin-top:20px" onclick="closePayment(); cart=[]; updateCartCount(); showToast('Order confirmed! 🧶')">Continue Shopping</button>
+    </div>`;
+  cart = [];
+  updateCartCount();
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+// Init
+renderProducts(PRODUCTS);
+</script>
+
+
+</body></html>
